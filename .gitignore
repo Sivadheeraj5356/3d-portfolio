@@ -1,0 +1,9 @@
+# Browser automation profiles contain private state and must stay local.
+**/chrome-profile*/
+**/chrome-shot*/
+**/user-data-dir*/
+**/playwright-report/
+**/test-results/
+.env
+.env.*
+!.env.example
